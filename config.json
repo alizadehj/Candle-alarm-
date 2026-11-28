@@ -1,0 +1,31 @@
+{
+  "symbols": {
+    "EURUSD": "EURUSD=X",
+    "GBPUSD": "GBPUSD=X",
+    "USDJPY": "USDJPY=X",
+    "USDCHF": "USDCHF=X",
+    "AUDUSD": "AUDUSD=X",
+    "USDCAD": "USDCAD=X",
+    "NZDUSD": "NZDUSD=X"
+  },
+  "timeframe_pairs": [["1d", "4h"], ["4h", "1h"], ["1h", "15m"], ["15m", "3m"]],
+  "directions": ["buy", "sell"],
+
+  "pin_bar_shadow_pct": 50,
+
+  "swing_left": 3,
+  "swing_right": 3,
+  "level_min_bars": 0,
+  "level_max_bars": 0,
+  "max_active_levels": 50,
+  "tolerance_atr_mult": 0,
+  "require_open_condition": false,
+
+  "breaker_body_mult": 1.0,
+
+  "day_anchor_ny_hour": 17,
+  "max_signal_age_minutes": 90,
+  "display_timezone": "Asia/Tehran",
+  "hourly_days": 700,
+  "minute_days": 6
+}
